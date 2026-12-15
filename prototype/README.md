@@ -26,7 +26,9 @@ python3 -m venv venv && ./venv/bin/pip install -r requirements.txt
 `cam.py` 是相機模型（焦距寫死為 554，相機位姿從 corners.npy 求），被 fit.py 等引用。
 `render.py` 是早期的單拍版本（只有發球段，帶慢放和原視頻上的軌跡）。
 
-模板背景圖是從 pikeqiutest3 截的一幀，沒放進倉庫。
+模板背景圖在 `assets/template_bg.png`（從 pikeqiutest3 截的一幀），test2 的中間數據在 `data/test2/`，可以直接拿來跑第 6 步以後的腳本（改一下路徑）。
+
+`archive/` 裡是被替代掉的版本：`shots.py`（端點法）、`shots2.py`（首尾串聯）、`render2.py`（斜俯視 + 場邊視角版）。失敗原因見 docs 的「試過但失敗的做法」。
 
 ## tools/（排查用）
 

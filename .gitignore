@@ -1,13 +1,4 @@
-# media & data stay local (public repo)
-*.mp4
-*.mov
-*.MOV
-*.png
-*.jpg
-*.raw
-*.npy
-data/
-assets/
 venv/
 __pycache__/
 .DS_Store
+*.raw
